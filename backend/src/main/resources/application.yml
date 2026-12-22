@@ -1,0 +1,21 @@
+server:
+  port: 8080
+  compression:
+    enabled: true
+    mime-types: application/json,text/plain
+    min-response-size: 1024
+
+spring:
+  application:
+    name: portfolio-api
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+
+portfolio:
+  sync:
+    worker-threads: 4
+    max-batch-size: 100
